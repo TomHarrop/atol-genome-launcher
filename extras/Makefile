@@ -21,6 +21,7 @@ test_generate_package:
 		--dp_metadata test-output/generate_assembly_package/ilOchLuni1/metadata.xlsx \
 		--dp_transfer_line test-output/generate_assembly_package/ilOchLuni1/transfer_line.txt \
 		--dp_email test-output/generate_assembly_package/ilOchLuni1/email.txt \
+		--dp_foldername test-output/generate_assembly_package/ilOchLuni1/foldername \
 		test-data/ilOchLuni1.2.json	
 
 changelog: CHANGELOG.md

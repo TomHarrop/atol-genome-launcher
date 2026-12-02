@@ -133,6 +133,7 @@ def get_ardc_handle(dry_run: bool = True) -> tuple[str, str]:
 
     return new_handle, assembly_id_serial
 
+
 def lookup_assembly_stats(
     seq_stats: pd.DataFrame, assembly_file: str
 ) -> tuple[int | float, int | float, int | float]:
@@ -262,6 +263,13 @@ def parse_arguments() -> argparse.Namespace:
         help="Path to write the txt file to email to help.",
     )
 
+    _ = outputs_parser.add_argument(
+        "--dp_foldername",
+        type=Path,
+        required=True,
+        help="Path to write the name of the folder on the Data Portal server.",
+    )
+
     _ = parser.add_argument(
         "manifest", type=existing_file, help="AToL assembly manifest."
     )
@@ -327,7 +335,9 @@ def main():
         handle = "FIXME"
         assembly_id_serial = "FIXME"
 
-    logger.info(f"Using ARDC handle {handle}, containing assembly_id_serial {assembly_id_serial}.")
+    logger.info(
+        f"Using ARDC handle {handle}, containing assembly_id_serial {assembly_id_serial}."
+    )
 
     # Today's date - the data portal uses three different formats
     today = date.today()
@@ -338,6 +348,14 @@ def main():
 
     # folder name where the files are deposited
     folder_name = f"{today3}_{data_portal_code}_AToL_{assembly_id_serial}"
+
+    # write the folder name
+    _ = args.dp_foldername.parent.mkdir(parents=True, exist_ok=True)
+    logger.info(f"Writing folder name to {args.dp_foldername}")
+    with open(args.dp_foldername, "wt") as f:
+        f.write(folder_name)
+
+    raise ValueError(folder_name)
 
     # write the filenames
     logger.info("Generating filepaths.")
