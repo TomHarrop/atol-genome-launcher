@@ -355,8 +355,6 @@ def main():
     with open(args.dp_foldername, "wt") as f:
         f.write(folder_name)
 
-    raise ValueError(folder_name)
-
     # write the filenames
     logger.info("Generating filepaths.")
     rendered_template = manifest.render_template_file(
