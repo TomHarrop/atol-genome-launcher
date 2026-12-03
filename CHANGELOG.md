@@ -1,60 +1,93 @@
 Changelog
 =========
 
+0.23.0 (2026-12-03)
+-------------------
+
+Changes
+
+~~~~~~~
+- Updates for draft assembly package generation. [Tom Harrop]
+
+  Updates for draft assembly package generation
+
+
+0.22.12 (2026-12-02)
+--------------------
+
+Fix
+~~~
+- BUSCO paths again. [Tom Harrop]
+
+
+0.22.11 (2026-12-02)
+--------------------
+
+Changes
+~~~~~~~
+
+- Add dp_foldername argument to generate-dataportal-metadata. For
+  <https://github.com/AToL-Bioinformatics/genome-launcher->
+  workflow/issues/41. [Tom Harrop]
+
+Fix
+
+~~~
+- Update BUSCO paths for purged assemblies. Fixes #64. [Tom Harrop]
+
+
 0.22.10 (2026-11-24)
 --------------------
 
 New
-
 ~~~
-- Get latest hold date from Canopy experiments. [Tom Harrop]
 
+- Get latest hold date from Canopy experiments. [Tom Harrop]
 
 0.22.9 (2026-11-17)
 -------------------
 
 Fix
-~~~
 
+~~~
 - Add ncbi_species and fix key name for BPA metadata. [Tom Harrop]
+
 
 0.22.8 (2026-11-12)
 -------------------
 
 Changes
-
 ~~~~~~~
-- Annotation is optional for BPA package. [Tom Harrop]
 
+- Annotation is optional for BPA package. [Tom Harrop]
 
 0.22.7 (2026-11-12)
 -------------------
 
 Changes
-~~~~~~~
 
+~~~~~~~
 - Bump broker to 0.1.8" [Tom Harrop]
+
 
 0.22.6 (2026-11-09)
 -------------------
 
 New
-
 ~~~
 - Mint ARDC handle with fallback to FIXME. Fixes #61. [Tom Harrop]
 
 Other
 ~~~~~
-
 - Merge pull request #62 from TomHarrop/mint_ardc_handle. [Tom Harrop]
 
   Mint ARDC handle on the fly !wip
+
 
 0.22.5 (2026-11-09)
 -------------------
 
 Fix
-
 ~~~
 - Fix missing assembly_id argument (fixes #63) [Tom Harrop]
 - Exclude raw_paths using inner dict Fixes #60. [Tom Harrop]
@@ -65,14 +98,13 @@ Fix
 
 Fix
 ~~~
-
 - Always use the file column for seq_stats index. [Tom Harrop]
+
 
 0.22.3 (2026-10-19)
 -------------------
 
 Fix
-
 ~~~
 - Coerce key to str so stats lookup works. [Tom Harrop]
 
@@ -82,14 +114,13 @@ Fix
 
 Fix
 ~~~
-
 - Missing templates. [Tom Harrop]
+
 
 0.22.1 (2026-10-19)
 -------------------
 
 Fix
-
 ~~~
 - Missing templates" [Tom Harrop]
 
@@ -99,12 +130,10 @@ Fix
 
 New
 ~~~
-
 - Generate metadata and filename list for BPA DP draft assembly package.
   [Tom Harrop]
 
 Other
-
 ~~~~~
 - Working draft script for generating Bioplatforms content. [Tom Harrop]
 - Add excel output. [Tom Harrop]
@@ -138,32 +167,32 @@ Fix
 
 Other
 ~~~~~
-
 - Ascc samplesheet bugfixes. [Amy Tims]
+
 
 0.21.3 (2026-10-04)
 -------------------
 
 Changes
-
 ~~~~~~~
-- Update broker dependency. [Tom Harrop]
 
+- Update broker dependency. [Tom Harrop]
 
 0.21.2 (2026-10-01)
 -------------------
-- Bump broker. [Tom Harrop]
 
+- Bump broker. [Tom Harrop]
 
 0.21.1 (2026-09-30)
 -------------------
-- Bump broker. [Tom Harrop]
 
+- Bump broker. [Tom Harrop]
 
 0.21.0 (2026-09-24)
 -------------------
 
 New
+
 ~~~
 - Register curation files in manifest. [Tom Harrop]
 
@@ -171,6 +200,7 @@ New
 
 Other
 ~~~~~
+
 - Merge branch 'main' into curation_files_merge. [Amy Tims]
 - Adding files for assembly type oxford_nanopore.phased. [Amy Tims]
 - Merge branch 'main' into curation_files_merge. [Amy Tims]
@@ -178,11 +208,11 @@ Other
 - Starting to update file lists for generating curation package. [Amy
   Tims]
 
-
 0.20.2 (2026-09-23)
 -------------------
 
 Fix
+
 ~~~
 - Handle 404 in check_for_tolid. [Tom Harrop]
 
@@ -192,29 +222,31 @@ Fix
 
 Fix
 ~~~
-- Import order for request-manifest. [Tom Harrop]
 
+- Import order for request-manifest. [Tom Harrop]
 
 0.20.0 (2026-09-22)
 -------------------
 
 New
+
 ~~~
 - Register annotation in the Manifest. [Tom Harrop]
 
 Other
 ~~~~~
+
 - Parse tiberius_model_cfg from augustus_dataset_name For
-  https://github.com/AToL-Bioinformatics/genome-launcher-
+  <https://github.com/AToL-Bioinformatics/genome-launcher->
   workflow/issues/46. [Tom Harrop]
 - Merge pull request #51 from TomHarrop/50-submit-run-to-ena-is-not-
   correctly-identifying-existing-qc_reads. [Tom Harrop]
-
 
 0.19.3 (2026-09-03)
 -------------------
 
 Fix
+
 ~~~
 - Handle pipeline_output in layout transparently. [Tom Harrop]
 
@@ -224,13 +256,14 @@ Fix
 
 Fix
 ~~~
-- Temporarily accept lane_number = None (see #45) [Tom Harrop]
 
+- Temporarily accept lane_number = None (see #45) [Tom Harrop]
 
 0.19.1 (2026-09-01)
 -------------------
 
 Fix
+
 ~~~
 - Typer Exit. [Tom Harrop]
 
@@ -240,16 +273,16 @@ Fix
 
 New
 ~~~
+
 - Output directories for Submission. [Tom Harrop]
 
 Changes
-~~~~~~~
 
+~~~~~~~
 - Add submission directories and make them accessible by get_dir. [Tom
   Harrop]
 
 Other
-
 ~~~~~
 - Merge pull request #44 from TomHarrop/chromosome_file. [Tom Harrop]
 
