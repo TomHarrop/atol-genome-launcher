@@ -616,7 +616,7 @@ have the same ToLID), they should have different assembly_versions.
     @field_validator("oatk_hmm_name")
     @classmethod
     def _check_oatk_hmm_name(cls, value: str) -> str:
-        if "_mito" in value:
+        if value is not None and "_mito" in value:
             raise ValueError("Exclude the _mito suffix")
         return value
 
