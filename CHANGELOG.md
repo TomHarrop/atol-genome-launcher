@@ -1,21 +1,30 @@
 Changelog
 =========
 
+0.23.1 (2026-12-03)
+-------------------
+
+Fix
+
+~~~
+- Check if oatk_hmm_name exists before validating. [Tom Harrop]
+
+
 0.23.0 (2026-12-03)
 -------------------
 
 Changes
-
 ~~~~~~~
+
 - Updates for draft assembly package generation. [Tom Harrop]
 
   Updates for draft assembly package generation
-
 
 0.22.12 (2026-12-02)
 --------------------
 
 Fix
+
 ~~~
 - BUSCO paths again. [Tom Harrop]
 
