@@ -224,16 +224,6 @@ def write_manifest(manifest: Manifest, outdir: Path) -> None:
             raise
 
 
-# FIXME. Hard coded defaults for now.
-_api_url = "https://api.atol.test.biocommons.org.au/api/v1/"
-
-_endpoints = {
-    "new_manifest": "assemblies/intent/",
-    "retrieve_manifest": "assemblies/manifest/",
-    "tolid_by_sample_id": "/api/v1/broker/tolids/",
-    "tolid_by_specimen_accession": "/api/v1/broker/tolids/by-specimen-accession/",
-}
-
 _long_read_types = ["PACBIO_SMRT", "OXFORD_NANOPORE"]
 
 
